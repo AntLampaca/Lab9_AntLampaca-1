@@ -33,4 +33,15 @@ def main():
         print(player1.get_name(), "tossed", side1)
         print(player2.get_name(), "tossed", side2)
 
-        
+        if side1 == side2:
+            player1.win_coin()
+            player2.lose_coin()
+            print("...It's a Match!", player1.get_name(), "wins a coin.")
+
+        else:
+            player2.win_coin()
+            player1.lose_coin()
+            print("... No Match!", player2.get_name(), "Wins a coin")
+
+        print()
+        print(player1.get_name(), "has", player1.get_wallet(), "coins.")
