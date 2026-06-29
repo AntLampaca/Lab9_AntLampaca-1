@@ -53,3 +53,16 @@ def main():
             break
 
         choice = input("Do you want to toss the coins? (y/n): ")
+
+    print("\n--- Final Score ---")
+    print(player1.get_name() + ":", player1.get_wallet())
+    print(player2.get_name() + ":", player2.get_wallet())
+
+    if player1.get_wallet() > player2.get_wallet():
+        print(player1.get_name(), "wins the game!")
+    elif player2.get_wallet() > player1.get_wallet():
+        print(player2.get_name(), "wins the game!")
+    else:
+        print("It's a draw!")
+    
+main()
