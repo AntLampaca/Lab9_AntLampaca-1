@@ -6,3 +6,17 @@ Player 1 wins a coin, otherwise Player 2 wins a coin. The game can be stopped at
 Starter Code: None
 Date: June 28, 2026
 """
+
+from player import Player
+
+def main():
+    print("--- Coin Match Game ---")
+
+    player1 = Player("Player 1")
+    player2 = Player("Player 2")
+
+    print(player1.get_name(), "has", player1.get_wallet(), "coins.")
+    print(player2.get_name(), "has", player2.get_wallet(), "coins.")
+    print()
+
+    choice = input("Do you want to toss the coins? (y/n): ")
