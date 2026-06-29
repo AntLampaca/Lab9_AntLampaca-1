@@ -45,3 +45,11 @@ def main():
 
         print()
         print(player1.get_name(), "has", player1.get_wallet(), "coins.")
+        print(player2.get_name(), "has", player2.get_wallet(), "coins.")
+        print()
+
+        if player1.get_wallet() == 0 or player2.get_wallet() == 0:
+            print("Game over! A player run out of coins.")
+            break
+
+        choice = input("Do you want to toss the coins? (y/n): ")
