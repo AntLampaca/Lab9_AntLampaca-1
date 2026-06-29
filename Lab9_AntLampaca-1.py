@@ -20,3 +20,17 @@ def main():
     print()
 
     choice = input("Do you want to toss the coins? (y/n): ")
+
+    while choice.lower() == 'y':
+        print("\nTossing...")
+
+        player1.toss_coin()
+        player2.toss_coin()
+
+        side1 = player1.get_coin_side()
+        side2 = player2.get_coin_side()
+
+        print(player1.get_name(), "tossed", side1)
+        print(player2.get_name(), "tossed", side2)
+
+        
